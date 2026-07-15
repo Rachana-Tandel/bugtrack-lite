@@ -43,3 +43,13 @@ class BugResponse(BaseModel):
 
     class Config:
         from_attributes = True
+
+class BugIntakeRequest(BaseModel):
+    title: str
+    description: str
+    severity: str = "Medium"
+    assigned_to: Optional[str] = None
+    source_system: Optional[str] = "Manual JSON Intake"
+    steps_to_reproduce: Optional[str] = None
+    expected_result: Optional[str] = None
+    actual_result: Optional[str] = None

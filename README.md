@@ -16,6 +16,10 @@ This project was created as a portfolio project to demonstrate full-stack develo
 - Update bug status
 - Delete bug reports
 - View dashboard metrics for total, open, in-progress, resolved, and critical bugs
+- Automated JSON bug intake workflow for reusable defect report creation
+- Backend logging for successful and failed intake events
+- Basic error handling for missing fields and invalid severity values
+- Technical runbook for setup, troubleshooting, and operational support
 
 ## Tech Stack
 

@@ -2,6 +2,7 @@ backend/venv/
 backend/__pycache__/
 backend/*.pyc
 backend/bugs.db
+backend/logs/
 
 frontend/node_modules/
 frontend/dist/
